@@ -11,7 +11,7 @@ catalog:
   react-dom: 19.3.0
   tailwindcss: 4.3.3
   vite: npm:@voidzero-dev/vite-plus-core@1.4.0
-  vite-plus: 1.4.0
+  vite-plus: 1.5.1
 
 overrides:
   # Earlier React Navigation declarations create a circular type alias in TypeScript 7.
